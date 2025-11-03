@@ -147,15 +147,6 @@ Individual Model Predictions: {'SVM': 'Spam', 'KNN': 'Spam', 'MLP': 'Spam'}
 Final Consensus Prediction: Spam
 ```
 
----
-
-## 📈 Confusion Matrix Visualization
-
-Below is a sample **confusion matrix** for all three models.
-
-![Confusion Matrix](assets/confusion_matrix.png)
-
----
 
 ## 🤝 Contributing
 We welcome contributions! If you'd like to improve the model or add new features:
@@ -176,15 +167,10 @@ We welcome contributions! If you'd like to improve the model or add new features
 
 ---
 
-## 📄 License
-This project is not licensed 
-
----
-
 ## 💬 Contact
 For questions or suggestions, feel free to reach out at:  
-**Email:** ashishkumarnith4@gmail.com  
-**GitHub:** [kashish049](https://github.com/kashish049)
+**Email:** dhimank831@gmail.com  
+
 
 ---
 
